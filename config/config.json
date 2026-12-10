@@ -1,0 +1,15 @@
+{
+  "build": "5c3a-fa4cf1",
+  "stack": [
+    "php",
+    "rust",
+    "go"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 828,
+  "rev": "8n8f-c712"
+}
