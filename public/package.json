@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "7DaysToDieTool2026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "yvvt-a14f"
+}
